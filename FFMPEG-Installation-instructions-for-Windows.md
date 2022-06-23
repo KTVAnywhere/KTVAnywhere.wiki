@@ -10,6 +10,8 @@
 ![explorer_RVvjHlN5Xt](https://user-images.githubusercontent.com/19296886/175205609-9ee1575a-adfa-452f-8ece-da64032cbd14.png)
 
 ![explorer_wKmHGYCGmQ](https://user-images.githubusercontent.com/19296886/175205622-f0c6344e-2ab2-4467-99d4-a75beef4ec88.png)
+
+
 2. **Add FFMPEG to path**
 * Click on the start icon and search for 'Edit the system environment variables'. Click on the result that matches.
 ![NVIDIA_Share_VFaH1SbZ4o](https://user-images.githubusercontent.com/19296886/175205930-7a02edaf-f996-4c5a-bf74-cdb726535842.png)
